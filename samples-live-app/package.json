@@ -1,0 +1,31 @@
+{
+  "name": "samples-live-app",
+  "version": "1.0.0",
+  "description": "SAMPLES-Live DJ Interface — molecules as music",
+  "main": "out/main/main.js",
+  "scripts": {
+    "dev": "env -u ELECTRON_RUN_AS_NODE electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "build:electron": "tsc -p tsconfig.electron.json"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "smiles-drawer": "^2.3.0",
+    "tone": "^15.1.22"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@vitejs/plugin-react": "^4.0.0",
+    "autoprefixer": "^10.5.0",
+    "electron": "^42.3.3",
+    "electron-vite": "^2.0.0",
+    "postcss": "^8.5.15",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.0.2",
+    "vite": "^5.0.0"
+  }
+}

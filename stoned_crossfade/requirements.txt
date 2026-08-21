@@ -1,0 +1,10 @@
+# Pinned to what's already installed in ../samples_venv (shared with cernaklabDJ)
+# so installing these doesn't touch that app's environment.
+rdkit-pypi==2022.9.5
+selfies==1.0.0
+numpy==1.26.4
+pandas==2.0.3
+
+# New for this app.
+streamlit>=1.28,<2
+pytest>=7,<9
