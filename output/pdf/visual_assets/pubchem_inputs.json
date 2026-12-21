@@ -1,0 +1,67 @@
+{
+  "acetylcholine": {
+    "smiles": "CC(=O)OCC[N+](C)(C)C",
+    "cid": 187,
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/acetylcholine/property/IsomericSMILES/JSON"
+  },
+  "aspirin": {
+    "smiles": "CC(=O)OC1=CC=CC=C1C(=O)O",
+    "cid": 2244,
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/aspirin/property/IsomericSMILES/JSON"
+  },
+  "caffeine": {
+    "smiles": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+    "cid": 2519,
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/caffeine/property/IsomericSMILES/JSON"
+  },
+  "codeine": {
+    "smiles": "CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)OC)O[C@H]3[C@H](C=C4)O",
+    "cid": 5284371,
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/codeine/property/IsomericSMILES/JSON"
+  },
+  "efinaconazole": {
+    "smiles": "C[C@H]([C@](CN1C=NC=N1)(C2=C(C=C(C=C2)F)F)O)N3CCC(=C)CC3",
+    "cid": 489181,
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/efinaconazole/property/IsomericSMILES/JSON"
+  },
+  "gefitinib": {
+    "smiles": "COC1=C(C=C2C(=C1)N=CN=C2NC3=CC(=C(C=C3)F)Cl)OCCCN4CCOCC4",
+    "cid": 123631,
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/gefitinib/property/IsomericSMILES/JSON"
+  },
+  "glutamine": {
+    "smiles": "C(CC(=O)N)[C@@H](C(=O)O)N",
+    "cid": 5961,
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/glutamine/property/IsomericSMILES/JSON"
+  },
+  "itraconazole": {
+    "smiles": "CCC(C)N1C(=O)N(C=N1)C2=CC=C(C=C2)N3CCN(CC3)C4=CC=C(C=C4)OC[C@H]5CO[C@](O5)(CN6C=NC=N6)C7=C(C=C(C=C7)Cl)Cl",
+    "cid": 55283,
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/itraconazole/property/IsomericSMILES/JSON"
+  },
+  "montelukast": {
+    "smiles": "CC(C)(C1=CC=CC=C1CC[C@H](C2=CC=CC(=C2)/C=C/C3=NC4=C(C=CC(=C4)Cl)C=C3)SCC5(CC5)CC(=O)O)O",
+    "cid": 5281040,
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/montelukast/property/IsomericSMILES/JSON"
+  },
+  "morphine": {
+    "smiles": "CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)O)O[C@H]3[C@H](C=C4)O",
+    "cid": 5288826,
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/morphine/property/IsomericSMILES/JSON"
+  },
+  "palbociclib": {
+    "smiles": "CC1=C(C(=O)N(C2=NC(=NC=C12)NC3=NC=C(C=C3)N4CCNCC4)C5CCCC5)C(=O)C",
+    "cid": 5330286,
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/palbociclib/property/IsomericSMILES/JSON"
+  },
+  "sitagliptin": {
+    "smiles": "C1CN2C(=NN=C2C(F)(F)F)CN1C(=O)C[C@@H](CC3=CC(=C(C=C3F)F)F)N",
+    "cid": 4369359,
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sitagliptin/property/IsomericSMILES/JSON"
+  },
+  "voriconazole": {
+    "smiles": "C[C@@H](C1=NC=NC=C1F)[C@](CN2C=NC=N2)(C3=C(C=C(C=C3)F)F)O",
+    "cid": 71616,
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/voriconazole/property/IsomericSMILES/JSON"
+  }
+}

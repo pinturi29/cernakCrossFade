@@ -1,0 +1,3 @@
+[submodule "cernaklabDJ"]
+	path = cernaklabDJ
+	url = https://github.com/pinturi29/cernaklabDJ.git

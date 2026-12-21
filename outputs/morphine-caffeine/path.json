@@ -1,0 +1,1002 @@
+[
+  {
+    "path_index": 0,
+    "slider_position": 0,
+    "smiles": "CN1CC[C@]23c4c5ccc(O)c4O[C@H]2[C@@H](O)C=C[C@H]3[C@H]1C5",
+    "selfies": "[C][N][C][C][C@expl][C][=C][C][=C][C][Branch1_1][C][O][=C][Ring1][Branch1_3][O][C@Hexpl][Ring1][Branch2_3][C@@Hexpl][Branch1_1][C][O][C][=C][C@Hexpl][Ring1][#C][C@Hexpl][Ring2][Ring1][Ring1][C][Ring1][#C]",
+    "similarity_A": 1.0,
+    "similarity_B": 0.0898876404494382,
+    "joint_similarity": -0.6873091819167463,
+    "progress": 0.08247422680412371
+  },
+  {
+    "path_index": 1,
+    "slider_position": 1,
+    "smiles": "CN1CCC23c4c5ccc(O)c4OC2C(O)C=CC3C1C5",
+    "selfies": "[C][N][C][C][C][C][=C][C][=C][C][Branch1_1][C][O][=C][Ring1][Branch1_3][O][C][Ring1][Branch2_3][C][Branch1_1][C][O][C][=C][C][Ring1][#C][C][Ring2][Ring1][Ring1][C][Ring1][#C]",
+    "similarity_A": 1.0,
+    "similarity_B": 0.0898876404494382,
+    "joint_similarity": -0.6873091819167463,
+    "progress": 0.08247422680412371
+  },
+  {
+    "path_index": 2,
+    "slider_position": 2,
+    "smiles": "CN1CCC23c4c5ccc(N)c4OC2C(O)C=CC3C1C5",
+    "selfies": "[C][N][C][C][C][C][=C][C][=C][C][Branch1_1][C][N][=C][Ring1][Branch1_3][O][C][Ring1][Branch2_3][C][Branch1_1][C][O][C][=C][C][Ring1][#C][C][Ring2][Ring1][Ring1][C][Ring1][#C]",
+    "similarity_A": 0.8181818181818182,
+    "similarity_B": 0.0898876404494382,
+    "joint_similarity": -0.4950393521840993,
+    "progress": 0.09898762654668165
+  },
+  {
+    "path_index": 3,
+    "slider_position": 3,
+    "smiles": "NN1CCC23c4c5ccc(O)c4OC2C(O)C=CC3C1C5",
+    "selfies": "[N][N][C][C][C][C][=C][C][=C][C][Branch1_1][C][O][=C][Ring1][Branch1_3][O][C][Ring1][Branch2_3][C][Branch1_1][C][O][C][=C][C][Ring1][#C][C][Ring2][Ring1][Ring1][C][Ring1][#C]",
+    "similarity_A": 0.8181818181818182,
+    "similarity_B": 0.06593406593406594,
+    "joint_similarity": -0.5692860643793827,
+    "progress": 0.07457627118644068
+  },
+  {
+    "path_index": 4,
+    "slider_position": 4,
+    "smiles": "CN1NCC23c4c5ccc(O)c4OC2C(O)C=CC3C1C5",
+    "selfies": "[C][N][N][C][C][C][=C][C][=C][C][Branch1_1][C][O][=C][Ring1][Branch1_3][O][C][Ring1][Branch2_3][C][Branch1_1][C][O][C][=C][C][Ring1][#C][C][Ring2][Ring1][Ring1][C][Ring1][#C]",
+    "similarity_A": 0.7391304347826086,
+    "similarity_B": 0.0898876404494382,
+    "joint_similarity": -0.41595437823518516,
+    "progress": 0.10842663523865646
+  },
+  {
+    "path_index": 5,
+    "slider_position": 5,
+    "smiles": "CN1CCC23c4c5ccc(O)c4NC2C(O)C=CC3C1C5",
+    "selfies": "[C][N][C][C][C][C][=C][C][=C][C][Branch1_1][C][O][=C][Ring1][Branch1_3][N][C][Ring1][Branch2_3][C][Branch1_1][C][O][C][=C][C][Ring1][#C][C][Ring2][Ring1][Ring1][C][Ring1][#C]",
+    "similarity_A": 0.6901408450704225,
+    "similarity_B": 0.0898876404494382,
+    "joint_similarity": -0.368288978305947,
+    "progress": 0.11523635625887604
+  },
+  {
+    "path_index": 6,
+    "slider_position": 6,
+    "smiles": "CN1CCC23c4c5ccc(O)c4CC2C(O)C=CC3C1C5",
+    "selfies": "[C][N][C][C][C][C][=C][C][=C][C][Branch1_1][C][O][=C][Ring1][Branch1_3][C][C][Ring1][Branch2_3][C][Branch1_1][C][O][C][=C][C][Ring1][#C][C][Ring2][Ring1][Ring1][C][Ring1][#C]",
+    "similarity_A": 0.6901408450704225,
+    "similarity_B": 0.0898876404494382,
+    "joint_similarity": -0.368288978305947,
+    "progress": 0.11523635625887604
+  },
+  {
+    "path_index": 7,
+    "slider_position": 7,
+    "smiles": "CN1CCC23c4c5ccc(O)c4OC2N(O)C=CC3C1C5",
+    "selfies": "[C][N][C][C][C][C][=C][C][=C][C][Branch1_1][C][O][=C][Ring1][Branch1_3][O][C][Ring1][Branch2_3][N][Branch1_1][C][O][C][=C][C][Ring1][#C][C][Ring2][Ring1][Ring1][C][Ring1][#C]",
+    "similarity_A": 0.6901408450704225,
+    "similarity_B": 0.10227272727272728,
+    "joint_similarity": -0.3328169931078333,
+    "progress": 0.12906483538679056
+  },
+  {
+    "path_index": 8,
+    "slider_position": 8,
+    "smiles": "CN1CCC23c4c5ccc(O)c4OC2OC=C(O)C3C1C5",
+    "selfies": "[C][N][C][C][C][C][=C][C][=C][C][Branch1_1][C][O][=C][Ring1][Branch1_3][O][C][Ring1][Branch2_3][O][C][=C][Branch1_1][C][O][C][Ring1][#C][C][Ring2][Ring1][Ring1][C][Ring1][#C]",
+    "similarity_A": 0.5789473684210527,
+    "similarity_B": 0.0898876404494382,
+    "joint_similarity": -0.263861039359179,
+    "progress": 0.134394341290893
+  },
+  {
+    "path_index": 9,
+    "slider_position": 9,
+    "smiles": "CN1CPC23c4c5ccc(O)c4NC2C(O)C=CC3C1C5",
+    "selfies": "[C][N][C][P][C][C][=C][C][=C][C][Branch1_1][C][O][=C][Ring1][Branch1_3][N][C][Ring1][Branch2_3][C][Branch1_1][C][O][C][=C][C][Ring1][#C][C][Ring2][Ring1][Ring1][C][Ring1][#C]",
+    "similarity_A": 0.5189873417721519,
+    "similarity_B": 0.0898876404494382,
+    "joint_similarity": -0.2096842773286282,
+    "progress": 0.14762905863116094
+  },
+  {
+    "path_index": 10,
+    "slider_position": 10,
+    "smiles": "CN1CCC2c3c4ccc(O)c3OC3C(=CC3O)C2C1C4",
+    "selfies": "[C][N][C][C][C][C][=C][C][=C][C][Branch1_1][C][O][=C][Ring1][Branch1_3][O][C][C][Branch1_2][Branch1_2][=C][C][Ring1][Ring2][O][C][Ring1][#C][C][Ring2][Ring1][Ring1][C][Ring1][#C]",
+    "similarity_A": 0.4634146341463415,
+    "similarity_B": 0.0898876404494382,
+    "joint_similarity": -0.16078718309318724,
+    "progress": 0.16245666171371967
+  },
+  {
+    "path_index": 11,
+    "slider_position": 11,
+    "smiles": "Oc1ccc2c3c1OC1CC1=CC1C3CCN(O)C1C2",
+    "selfies": "[O][C][=C][C][=C][C][=C][Ring1][Branch1_2][O][C][C][C][Ring1][Ring1][=C][C][C][Ring1][Branch2_2][C][C][N][Branch1_1][C][O][C][Ring1][Branch1_3][C][Ring1][S]",
+    "similarity_A": 0.37209302325581395,
+    "similarity_B": 0.06741573033707865,
+    "joint_similarity": -0.14013859136036608,
+    "progress": 0.15338882282996433
+  },
+  {
+    "path_index": 12,
+    "slider_position": 12,
+    "smiles": "Oc1ccc2c3c1CC1CC1=CC1C3CCN(O)C1C2",
+    "selfies": "[O][C][=C][C][=C][C][=C][Ring1][Branch1_2][C][C][C][C][Ring1][Ring1][=C][C][C][Ring1][Branch2_2][C][C][N][Branch1_1][C][O][C][Ring1][Branch1_3][C][Ring1][S]",
+    "similarity_A": 0.3111111111111111,
+    "similarity_B": 0.06741573033707865,
+    "joint_similarity": -0.0885062857478188,
+    "progress": 0.17810026385224273
+  },
+  {
+    "path_index": 13,
+    "slider_position": 13,
+    "smiles": "CC1N(O)C2Cc3ccc(O)c4c3C3C(CC=CC312)O4",
+    "selfies": "[C][C][N][Branch1_1][C][O][C][C][C][=C][C][=C][Branch1_1][C][O][C][=C][Ring1][Branch1_3][C][C][Branch1_1][N][C][C][=C][C][Ring1][Branch1_2][Ring2][Ring1][C][Ring1][#C][O][Ring1][Branch2_2]",
+    "similarity_A": 0.36046511627906974,
+    "similarity_B": 0.08045977011494253,
+    "joint_similarity": -0.09705721880034052,
+    "progress": 0.1824795392543195
+  },
+  {
+    "path_index": 14,
+    "slider_position": 14,
+    "smiles": "CC1N(O)C2Cc3ccc(O)c4c3C3C(NC=CC312)O4",
+    "selfies": "[C][C][N][Branch1_1][C][O][C][C][C][=C][C][=C][Branch1_1][C][O][C][=C][Ring1][Branch1_3][C][C][Branch1_1][N][N][C][=C][C][Ring1][Branch1_2][Ring2][Ring1][C][Ring1][#C][O][Ring1][Branch2_2]",
+    "similarity_A": 0.3448275862068966,
+    "similarity_B": 0.08045977011494253,
+    "joint_similarity": -0.08399278363196522,
+    "progress": 0.18918918918918917
+  },
+  {
+    "path_index": 15,
+    "slider_position": 15,
+    "smiles": "CC1NOC2Oc3c(O)ccc4c3C23C(C4)N13",
+    "selfies": "[C][C][N][O][C][O][C][=C][Branch1_1][C][O][C][=C][C][=C][Ring1][Branch1_3][C][Ring1][Branch2_3][C][Branch1_1][Ring2][C][Ring1][Branch1_1][N][Ring1][S][Ring1][Ring2]",
+    "similarity_A": 0.3625,
+    "similarity_B": 0.08860759493670886,
+    "joint_similarity": -0.07836605045802485,
+    "progress": 0.19642230796211857
+  },
+  {
+    "path_index": 16,
+    "slider_position": 16,
+    "smiles": "CC1C=C2C1Oc1c(O)ccc3c1C1CCN(C)C(C3)C21",
+    "selfies": "[C][C][C][=C][C][Ring1][Ring2][O][C][=C][Branch1_1][C][O][C][=C][C][=C][Ring1][Branch1_3][C][C][C][N][Branch1_1][C][C][C][Branch1_1][Ring2][C][Ring1][Branch2_2][C][Ring2][Ring1][C][Ring1][Branch2_1]",
+    "similarity_A": 0.4117647058823529,
+    "similarity_B": 0.10227272727272728,
+    "joint_similarity": -0.08524028541147138,
+    "progress": 0.19895968790637192
+  },
+  {
+    "path_index": 17,
+    "slider_position": 17,
+    "smiles": "CC(O)=C1OC2OC3=CC4=C1C21CCN(C)C(C4)C1C=C3",
+    "selfies": "[C][C][Branch1_1][C][O][=C][O][C][O][C][=C][C][=C][Ring1][Branch2_1][C][Ring1][Branch1_3][C][C][N][Branch1_1][C][C][C][Branch1_1][Ring2][C][Ring1][Branch2_2][C][Ring1][Branch2_1][C][=C][Ring1][=C]",
+    "similarity_A": 0.3793103448275862,
+    "similarity_B": 0.10227272727272728,
+    "joint_similarity": -0.05841674774810842,
+    "progress": 0.2123677786818552
+  },
+  {
+    "path_index": 18,
+    "slider_position": 18,
+    "smiles": "CN1CCC2C3=C4C=CC(O)=C(C(O)C=CC2C1C4)C3O",
+    "selfies": "[C][N][C][C][C][C][=C][C][=C][C][Branch1_1][C][O][=C][Branch1_1][S][C][Branch1_1][C][O][C][=C][C][Ring1][=N][C][Ring1][P][C][Ring1][=N][C][Ring1][#C][O]",
+    "similarity_A": 0.32222222222222224,
+    "similarity_B": 0.09090909090909091,
+    "joint_similarity": -0.03966152599754191,
+    "progress": 0.22004889975550124
+  },
+  {
+    "path_index": 19,
+    "slider_position": 19,
+    "smiles": "N=C1CN2NC3c4cccc(c43)CCC2C(O)C1O",
+    "selfies": "[N][=C][C][N][N][C][C][=C][C][=C][C][Branch1_2][Branch1_2][=C][Ring1][Branch1_2][Ring1][Branch1_3][C][C][C][Ring1][N][C][Branch1_1][C][O][C][Ring1][P][O]",
+    "similarity_A": 0.2391304347826087,
+    "similarity_B": 0.07058823529411765,
+    "joint_similarity": -0.02181043617642168,
+    "progress": 0.22791081750619321
+  },
+  {
+    "path_index": 20,
+    "slider_position": 20,
+    "smiles": "CN1NCC23c4ccccc4C4C1C2C(O)C(O)C43",
+    "selfies": "[C][N][N][C][C][C][=C][C][=C][C][=C][Ring1][Branch1_2][C][C][Ring1][N][C][Ring1][Branch2_3][C][Branch1_1][C][O][C][Branch1_1][C][O][C][Ring1][Branch2_1][Ring1][#C]",
+    "similarity_A": 0.22580645161290322,
+    "similarity_B": 0.07058823529411765,
+    "joint_similarity": -0.011154759222019193,
+    "progress": 0.23815620998719592
+  },
+  {
+    "path_index": 21,
+    "slider_position": 21,
+    "smiles": "CN1NCC23c4ccccc4C4C1C2C(O)C(O)C43O",
+    "selfies": "[C][N][N][C][C][C][=C][C][=C][C][=C][Ring1][Branch1_2][C][C][Ring1][N][C][Ring1][Branch2_3][C][Branch1_1][C][O][C][Branch1_1][C][O][C][Ring1][Branch2_1][Ring1][#C][O]",
+    "similarity_A": 0.20833333333333334,
+    "similarity_B": 0.06896551724137931,
+    "joint_similarity": -0.0011378535481894679,
+    "progress": 0.24870466321243523
+  },
+  {
+    "path_index": 22,
+    "slider_position": 22,
+    "smiles": "CN1CCC23c4ccccc4C4C1C2C(C)(OO)C43O",
+    "selfies": "[C][N][C][C][C][C][=C][C][=C][C][=C][Ring1][Branch1_2][C][C][Ring1][N][C][Ring1][Branch2_3][C][Branch1_1][C][C][Branch1_1][Ring1][O][O][C][Ring1][Branch2_1][Ring1][#C][O]",
+    "similarity_A": 0.24731182795698925,
+    "similarity_B": 0.08139534883720931,
+    "joint_similarity": -0.0024764772230706947,
+    "progress": 0.24762267021681247
+  },
+  {
+    "path_index": 23,
+    "slider_position": 23,
+    "smiles": "CC12CN3C4(O)CC1C34Cc1ccccc12",
+    "selfies": "[C][C][C][N][C][Branch1_1][C][O][C][C][Ring1][Branch1_3][C][Ring1][Branch1_2][Ring1][Branch1_1][C][C][=C][C][=C][C][=C][Ring1][Branch1_2][Ring1][#C]",
+    "similarity_A": 0.19101123595505617,
+    "similarity_B": 0.0641025641025641,
+    "joint_similarity": 0.001026034487393094,
+    "progress": 0.251270468661773
+  },
+  {
+    "path_index": 24,
+    "slider_position": 24,
+    "smiles": "CCN1CC2(C)c3cc4ccc3CC1C2C(OOO)=C4",
+    "selfies": "[C][C][N][C][C][Branch1_1][C][C][C][=C][C][=C][C][=C][Ring1][Branch1_2][C][C][Ring1][N][C][Ring1][O][C][Branch1_1][Ring2][O][O][O][=C][Ring1][N]",
+    "similarity_A": 0.24468085106382978,
+    "similarity_B": 0.09302325581395349,
+    "joint_similarity": 0.026995174108632076,
+    "progress": 0.2754578754578754
+  },
+  {
+    "path_index": 25,
+    "slider_position": 25,
+    "smiles": "CCCN1CC2(C)c3cc4ccc3CC1C2C(OOO)=C4",
+    "selfies": "[C][C][C][N][C][C][Branch1_1][C][C][C][=C][C][=C][C][=C][Ring1][Branch1_2][C][C][Ring1][N][C][Ring1][O][C][Branch1_1][Ring2][O][O][O][=C][Ring1][N]",
+    "similarity_A": 0.23711340206185566,
+    "similarity_B": 0.0898876404494382,
+    "joint_similarity": 0.025562840107301272,
+    "progress": 0.2748848742472547
+  },
+  {
+    "path_index": 26,
+    "slider_position": 26,
+    "smiles": "CC(OOO)N1CCCc2ccccc2C1C",
+    "selfies": "[C][C][Branch1_1][Ring2][O][O][O][N][C][C][C][C][=C][C][=C][C][=C][Ring1][Branch1_2][C][Ring1][O][C]",
+    "similarity_A": 0.18681318681318682,
+    "similarity_B": 0.0759493670886076,
+    "joint_similarity": 0.03215951558563786,
+    "progress": 0.28904182106934884
+  },
+  {
+    "path_index": 27,
+    "slider_position": 27,
+    "smiles": "CC(OO)N1CCCc2ccccc2C1C",
+    "selfies": "[C][C][Branch1_1][Ring1][O][O][N][C][C][C][C][=C][C][=C][C][=C][Ring1][Branch1_2][C][Ring1][O][C]",
+    "similarity_A": 0.19318181818181818,
+    "similarity_B": 0.07894736842105263,
+    "joint_similarity": 0.03419489583924469,
+    "progress": 0.29010989010989013
+  },
+  {
+    "path_index": 28,
+    "slider_position": 28,
+    "smiles": "CC1=C2CCc3ccccc3C12C(=N)CC=CCOO",
+    "selfies": "[C][C][=C][C][C][C][=C][C][=C][C][=C][Ring1][Branch1_2][C][Ring1][O][Ring1][Branch2_3][C][Branch1_2][C][=N][C][C][=C][C][O][O]",
+    "similarity_A": 0.15841584158415842,
+    "similarity_B": 0.06818181818181818,
+    "joint_similarity": 0.036106873933472804,
+    "progress": 0.30089374379344586
+  },
+  {
+    "path_index": 29,
+    "slider_position": 29,
+    "smiles": "CC12CCCc3cccc(c31)N(CC(=NO)OC=C=O)C2",
+    "selfies": "[C][C][C][C][C][C][=C][C][=C][C][Branch1_2][Branch1_2][=C][Ring1][Branch1_2][Ring1][Branch2_3][N][Branch1_1][O][C][C][Branch1_2][Ring1][=N][O][O][C][=C][=O][C][Ring2][Ring1][Ring2]",
+    "similarity_A": 0.17647058823529413,
+    "similarity_B": 0.07777777777777778,
+    "joint_similarity": 0.04439018227864427,
+    "progress": 0.3059125964010283
+  },
+  {
+    "path_index": 30,
+    "slider_position": 30,
+    "smiles": "N=CCOC1=Cn2ccc(=NCCO)c(c2)CC1",
+    "selfies": "[N][=C][C][O][C][=C][N][C][=C][C][Branch1_2][Branch1_1][=N][C][C][O][C][Branch1_2][Ring2][=C][Ring1][Branch2_3][C][C][Ring1][=C]",
+    "similarity_A": 0.13131313131313133,
+    "similarity_B": 0.05952380952380952,
+    "joint_similarity": 0.03698002270342667,
+    "progress": 0.3119092627599243
+  },
+  {
+    "path_index": 31,
+    "slider_position": 31,
+    "smiles": "CCCN1C2CCc3ccc(cc3C1C)C=C2OOO",
+    "selfies": "[C][C][C][N][C][C][C][C][=C][C][=C][Branch1_1][Branch2_2][C][=C][Ring1][Branch1_2][C][Ring1][O][C][C][=C][Ring1][=N][O][O][O]",
+    "similarity_A": 0.19387755102040816,
+    "similarity_B": 0.09302325581395349,
+    "joint_similarity": 0.06604120339443262,
+    "progress": 0.3242349048800662
+  },
+  {
+    "path_index": 32,
+    "slider_position": 32,
+    "smiles": "OCCOC1OC2=CC3C4=CC3=C1N4C=C2",
+    "selfies": "[O][C][C][O][C][O][C][=C][C][C][=C][C][Ring1][Ring2][=C][Ring1][Branch2_2][N][Ring1][Branch1_1][C][=C][Ring1][Branch2_3]",
+    "similarity_A": 0.15053763440860216,
+    "similarity_B": 0.07692307692307693,
+    "joint_similarity": 0.062272193407321944,
+    "progress": 0.3381818181818182
+  },
+  {
+    "path_index": 33,
+    "slider_position": 33,
+    "smiles": "ONCOC1OC2=CC3C4=CC3=C1N4C=C2",
+    "selfies": "[O][N][C][O][C][O][C][=C][C][C][=C][C][Ring1][Ring2][=C][Ring1][Branch2_2][N][Ring1][Branch1_1][C][=C][Ring1][Branch2_3]",
+    "similarity_A": 0.15053763440860216,
+    "similarity_B": 0.07692307692307693,
+    "joint_similarity": 0.062272193407321944,
+    "progress": 0.3381818181818182
+  },
+  {
+    "path_index": 34,
+    "slider_position": 34,
+    "smiles": "C=C1C=C(C)C(CC)(CO)CC2CCC=C3CC12CO3",
+    "selfies": "[C][=C][C][=C][Branch1_1][C][C][C][Branch1_1][Ring1][C][C][Branch1_1][Ring1][C][O][C][C][C][C][C][=C][C][C][Ring1][P][Ring1][Branch1_3][C][O][Ring1][Branch1_1]",
+    "similarity_A": 0.1262135922330097,
+    "similarity_B": 0.06896551724137931,
+    "joint_similarity": 0.06261552162149604,
+    "progress": 0.35334476843910806
+  },
+  {
+    "path_index": 35,
+    "slider_position": 35,
+    "smiles": "C=C1C=C(C)C(C)(CO)CC2CCC=C3CC12CO3",
+    "selfies": "[C][=C][C][=C][Branch1_1][C][C][C][Branch1_1][C][C][Branch1_1][Ring1][C][O][C][C][C][C][C][=C][C][C][Ring1][S][Ring1][Branch1_3][C][O][Ring1][Branch1_1]",
+    "similarity_A": 0.13,
+    "similarity_B": 0.07142857142857142,
+    "joint_similarity": 0.06535315755587949,
+    "progress": 0.35460992907801414
+  },
+  {
+    "path_index": 36,
+    "slider_position": 36,
+    "smiles": "C=C1C=C(C)C(C)(CO)C=C2CCC=C3CC12CO3",
+    "selfies": "[C][=C][C][=C][Branch1_1][C][C][C][Branch1_1][C][C][Branch1_1][Ring1][C][O][C][=C][C][C][C][=C][C][C][Ring1][S][Ring1][Branch1_3][C][O][Ring1][Branch1_1]",
+    "similarity_A": 0.1414141414141414,
+    "similarity_B": 0.08433734939759036,
+    "joint_similarity": 0.08594601719313472,
+    "progress": 0.37358490566037733
+  },
+  {
+    "path_index": 37,
+    "slider_position": 37,
+    "smiles": "C=C(C=CC)C12COC(=CCCC1=CC(C)CO)C2",
+    "selfies": "[C][=C][Branch1_1][Ring2][C][=C][C][C][C][O][C][Branch1_2][=C][=C][C][C][C][Ring1][Branch2_1][=C][C][Branch1_1][C][C][C][O][C][Ring1][=C]",
+    "similarity_A": 0.0970873786407767,
+    "similarity_B": 0.058823529411764705,
+    "joint_similarity": 0.061626659445319164,
+    "progress": 0.3772893772893773
+  },
+  {
+    "path_index": 38,
+    "slider_position": 38,
+    "smiles": "CC(N)=C1C2CC(=O)CC1(C#CCO)C2",
+    "selfies": "[C][C][Branch1_1][C][N][=C][C][C][C][Branch1_2][C][=O][C][C][Ring1][Branch1_3][Branch1_1][Branch1_1][C][#C][C][O][C][Ring1][O]",
+    "similarity_A": 0.10989010989010989,
+    "similarity_B": 0.0684931506849315,
+    "joint_similarity": 0.07391032529613246,
+    "progress": 0.38396624472573837
+  },
+  {
+    "path_index": 39,
+    "slider_position": 39,
+    "smiles": "CC(O)C1C2CC(=O)CC1(C)C2",
+    "selfies": "[C][C][Branch1_1][C][O][C][C][C][C][Branch1_2][C][=O][C][C][Ring1][Branch1_3][Branch1_1][C][C][C][Ring1][Branch2_1]",
+    "similarity_A": 0.12195121951219512,
+    "similarity_B": 0.078125,
+    "joint_similarity": 0.08656429075086287,
+    "progress": 0.3904761904761905
+  },
+  {
+    "path_index": 40,
+    "slider_position": 40,
+    "smiles": "C=CC1(OCC)CC2=C1CC=NN(O)C(C)C2O",
+    "selfies": "[C][=C][C][Branch1_1][Ring2][O][C][C][C][C][=C][Ring1][Branch1_3][C][C][=N][N][Branch1_1][C][O][C][Branch1_1][C][C][C][Ring1][Branch2_3][O]",
+    "similarity_A": 0.13541666666666666,
+    "similarity_B": 0.08860759493670886,
+    "joint_similarity": 0.09996230291205674,
+    "progress": 0.3955267804590936
+  },
+  {
+    "path_index": 41,
+    "slider_position": 41,
+    "smiles": "C=CC1(OCC)CC2=C1CC=NN(O)C(C)C2C=CO",
+    "selfies": "[C][=C][C][Branch1_1][Ring2][O][C][C][C][C][=C][Ring1][Branch1_3][C][C][=N][N][Branch1_1][C][O][C][Branch1_1][C][C][C][Ring1][Branch2_3][C][=C][O]",
+    "similarity_A": 0.11650485436893204,
+    "similarity_B": 0.08235294117647059,
+    "joint_similarity": 0.10007195422427667,
+    "progress": 0.41412981045376224
+  },
+  {
+    "path_index": 42,
+    "slider_position": 42,
+    "smiles": "CC1=C2OC3=CCCNC2CC=C3C(C)N=C1",
+    "selfies": "[C][C][=C][O][C][=C][C][C][N][C][Ring1][Branch2_1][C][C][=C][Ring1][Branch2_2][C][Branch1_1][C][C][N][=C][Ring1][S]",
+    "similarity_A": 0.14736842105263157,
+    "similarity_B": 0.10256410256410256,
+    "joint_similarity": 0.12198236086890478,
+    "progress": 0.4103671706263499
+  },
+  {
+    "path_index": 43,
+    "slider_position": 43,
+    "smiles": "CC1=C2OC3=CCCN(C=C3C(C)N=C1)C2N",
+    "selfies": "[C][C][=C][O][C][=C][C][C][N][Branch1_1][=N][C][=C][Ring1][Branch1_3][C][Branch1_1][C][C][N][=C][Ring1][=C][C][Ring1][=C][N]",
+    "similarity_A": 0.16129032258064516,
+    "similarity_B": 0.11842105263157894,
+    "joint_similarity": 0.14634713164535126,
+    "progress": 0.4233687405159332
+  },
+  {
+    "path_index": 44,
+    "slider_position": 44,
+    "smiles": "CC1=C2OC3=CCCNC2NC=C3C(C)N=C1",
+    "selfies": "[C][C][=C][O][C][=C][C][C][N][C][Ring1][Branch2_1][N][C][=C][Ring1][Branch2_2][C][Branch1_1][C][C][N][=C][Ring1][S]",
+    "similarity_A": 0.13541666666666666,
+    "similarity_B": 0.10256410256410256,
+    "joint_similarity": 0.13068499914594842,
+    "progress": 0.43097643097643096
+  },
+  {
+    "path_index": 45,
+    "slider_position": 45,
+    "smiles": "CC(=CN1C2=CCC3=C1C(C)NCC23)NO",
+    "selfies": "[C][C][Branch2_2][Ring1][Branch1_1][=C][N][C][=C][C][C][=C][Ring1][Branch1_2][C][Branch1_1][C][C][N][C][C][Ring1][Branch2_3][Ring1][Branch1_3][N][O]",
+    "similarity_A": 0.11702127659574468,
+    "similarity_B": 0.09333333333333334,
+    "joint_similarity": 0.12392010257521614,
+    "progress": 0.44369521240728255
+  },
+  {
+    "path_index": 46,
+    "slider_position": 46,
+    "smiles": "CC(O)=CN1C2=CCC3=C1C(C)NCC23",
+    "selfies": "[C][C][Branch1_1][C][O][=C][N][C][=C][C][C][=C][Ring1][Branch1_2][C][Branch1_1][C][C][N][C][C][Ring1][Branch2_3][Ring1][Branch1_3]",
+    "similarity_A": 0.12087912087912088,
+    "similarity_B": 0.09722222222222222,
+    "joint_similarity": 0.12960436535790212,
+    "progress": 0.4457662701189643
+  },
+  {
+    "path_index": 47,
+    "slider_position": 47,
+    "smiles": "O=C1CC(O)C2(C1)C(=O)C2=CO",
+    "selfies": "[O][=C][C][C][Branch1_1][C][O][C][Branch1_1][Ring2][C][Ring1][Branch1_2][C][Branch1_2][C][=O][C][Ring1][Branch1_1][=C][O]",
+    "similarity_A": 0.13580246913580246,
+    "similarity_B": 0.11290322580645161,
+    "joint_similarity": 0.1527453630613317,
+    "progress": 0.45396317053642915
+  },
+  {
+    "path_index": 48,
+    "slider_position": 48,
+    "smiles": "O=C1CC(O)C23C(=O)C2=C(CO)C13",
+    "selfies": "[O][=C][C][C][Branch1_1][C][O][C][C][Branch1_2][C][=O][C][Ring1][Ring2][=C][Branch1_1][Ring1][C][O][C][Ring1][N][Ring1][Branch2_1]",
+    "similarity_A": 0.14457831325301204,
+    "similarity_B": 0.125,
+    "joint_similarity": 0.17226322273484818,
+    "progress": 0.4636871508379888
+  },
+  {
+    "path_index": 49,
+    "slider_position": 49,
+    "smiles": "COCC1C=C2CC2=C2C=C(C)N(C)C(O2)O1",
+    "selfies": "[C][O][C][C][C][=C][C][C][Ring1][Ring1][=C][C][=C][Branch1_1][C][C][N][Branch1_1][C][C][C][Branch1_1][Ring2][O][Ring1][Branch2_1][O][Ring1][=C]",
+    "similarity_A": 0.14893617021276595,
+    "similarity_B": 0.13333333333333333,
+    "joint_similarity": 0.18672223559969048,
+    "progress": 0.4723618090452262
+  },
+  {
+    "path_index": 50,
+    "slider_position": 51,
+    "smiles": "Cc1cnn(C)c2c3oc1C(N)N(C=2)CCC=3",
+    "selfies": "[C][C][C][=N][N][Branch1_1][C][C][C][C][O][C][Expl=Ring1][Branch2_2][C][Branch1_1][C][N][N][Branch1_1][Ring2][C][Expl=Ring1][Branch2_1][C][C][C][Expl=Ring1][Branch2_3]",
+    "similarity_A": 0.16129032258064516,
+    "similarity_B": 0.14864864864864866,
+    "joint_similarity": 0.20991711538076338,
+    "progress": 0.47960618846694797
+  },
+  {
+    "path_index": 51,
+    "slider_position": 52,
+    "smiles": "COCNC1=CC2CCN(C)NCC2C1=O",
+    "selfies": "[C][O][C][N][C][=C][C][C][C][N][Branch1_1][C][C][N][C][C][Ring1][Branch2_1][C][Ring1][O][=O]",
+    "similarity_A": 0.12903225806451613,
+    "similarity_B": 0.1232876712328767,
+    "joint_similarity": 0.17957401087739988,
+    "progress": 0.48861646234676004
+  },
+  {
+    "path_index": 52,
+    "slider_position": 53,
+    "smiles": "CC1C=C(NCC#N)C(=O)N2CC12",
+    "selfies": "[C][C][C][=C][Branch1_1][Branch1_1][N][C][C][#N][C][Branch1_2][C][=O][N][C][C][Ring1][N][Ring1][Ring1]",
+    "similarity_A": 0.10344827586206896,
+    "similarity_B": 0.10606060606060606,
+    "joint_similarity": 0.15372885028623962,
+    "progress": 0.5062344139650873
+  },
+  {
+    "path_index": 53,
+    "slider_position": 54,
+    "smiles": "CNC1C2CCC=NC(=O)N1C2",
+    "selfies": "[C][N][C][C][C][C][C][=N][C][Branch1_2][C][=O][N][Ring1][Branch2_2][C][Ring1][Branch2_2]",
+    "similarity_A": 0.10588235294117647,
+    "similarity_B": 0.109375,
+    "joint_similarity": 0.15657305715824776,
+    "progress": 0.5081127241673783
+  },
+  {
+    "path_index": 54,
+    "slider_position": 55,
+    "smiles": "CC12C=C1CC1=C(CCC=N1)C2=O",
+    "selfies": "[C][C][C][=C][Ring1][Ring1][C][C][=C][Branch1_1][Branch1_3][C][C][C][=N][Ring1][Branch1_2][C][Ring1][O][=O]",
+    "similarity_A": 0.12790697674418605,
+    "similarity_B": 0.13846153846153847,
+    "joint_similarity": 0.18267233119258444,
+    "progress": 0.5198119543317663
+  },
+  {
+    "path_index": 55,
+    "slider_position": 56,
+    "smiles": "CC1C2=CN2CC(=O)C2=C1N=CCC2",
+    "selfies": "[C][C][C][=C][N][Ring1][Ring1][C][C][Branch1_2][C][=O][C][=C][Ring1][Branch2_2][N][=C][C][C][Ring1][Branch1_2]",
+    "similarity_A": 0.13636363636363635,
+    "similarity_B": 0.14925373134328357,
+    "joint_similarity": 0.19282009870525396,
+    "progress": 0.5225653206650831
+  },
+  {
+    "path_index": 56,
+    "slider_position": 57,
+    "smiles": "CCCCC1(C)C(=O)C2=CN1COCN2",
+    "selfies": "[C][C][C][C][C][Branch1_1][C][C][C][Branch1_2][C][=O][C][=C][N][Ring1][Branch1_3][C][O][C][N][Ring1][Branch1_3]",
+    "similarity_A": 0.0967741935483871,
+    "similarity_B": 0.11267605633802817,
+    "joint_similarity": 0.1345783622115814,
+    "progress": 0.5379609544468548
+  },
+  {
+    "path_index": 57,
+    "slider_position": 58,
+    "smiles": "CCCC1(C)C(=O)C2=CN1COCN2",
+    "selfies": "[C][C][C][C][Branch1_1][C][C][C][Branch1_2][C][=O][C][=C][N][Ring1][Branch1_3][C][O][C][N][Ring1][Branch1_3]",
+    "similarity_A": 0.1,
+    "similarity_B": 0.11764705882352941,
+    "joint_similarity": 0.13798118088065678,
+    "progress": 0.5405405405405406
+  },
+  {
+    "path_index": 58,
+    "slider_position": 59,
+    "smiles": "CN1C=C1CC1=C(C=O)CCC=N1",
+    "selfies": "[C][N][C][=C][Ring1][Ring1][C][C][=C][Branch1_1][Ring1][C][=O][C][C][C][=N][Ring1][Branch2_1]",
+    "similarity_A": 0.11627906976744186,
+    "similarity_B": 0.140625,
+    "joint_similarity": 0.15653041494411896,
+    "progress": 0.5473833097595474
+  },
+  {
+    "path_index": 59,
+    "slider_position": 60,
+    "smiles": "CC1CCN(C=O)CN1C1=CN1C",
+    "selfies": "[C][C][C][C][N][Branch1_1][Ring1][C][=O][C][N][Ring1][Branch2_1][C][=C][N][Ring1][Ring1][C]",
+    "similarity_A": 0.11764705882352941,
+    "similarity_B": 0.14285714285714285,
+    "joint_similarity": 0.1578634419660103,
+    "progress": 0.5483870967741936
+  },
+  {
+    "path_index": 60,
+    "slider_position": 61,
+    "smiles": "C=C1C2=C(CCN=CC1C)CCC(C)C(=O)N2C",
+    "selfies": "[C][=C][C][=C][Branch1_1][Branch2_2][C][C][N][=C][C][Ring1][Branch2_1][C][C][C][C][Branch1_1][C][C][C][Branch1_2][C][=O][N][Ring1][#C][C]",
+    "similarity_A": 0.13541666666666666,
+    "similarity_B": 0.1780821917808219,
+    "joint_similarity": 0.17067494344278927,
+    "progress": 0.5680473372781064
+  },
+  {
+    "path_index": 61,
+    "slider_position": 62,
+    "smiles": "CNC1CC(=O)C(C)C2=C(C1=O)C(C)ON2",
+    "selfies": "[C][N][C][C][C][Branch1_2][C][=O][C][Branch1_1][C][C][C][=C][Branch1_1][Branch1_1][C][Ring1][Branch2_2][=O][C][Branch1_1][C][C][O][N][Ring1][Branch2_1]",
+    "similarity_A": 0.11956521739130435,
+    "similarity_B": 0.15942028985507245,
+    "joint_similarity": 0.1501480504159619,
+    "progress": 0.5714285714285714
+  },
+  {
+    "path_index": 62,
+    "slider_position": 63,
+    "smiles": "CC1ONC2=C1C(=O)C(NN)CC(=O)N2C",
+    "selfies": "[C][C][O][N][C][=C][Ring1][Branch1_1][C][Branch1_2][C][=O][C][Branch1_1][Ring1][N][N][C][C][Branch1_2][C][=O][N][Ring1][O][C]",
+    "similarity_A": 0.13186813186813187,
+    "similarity_B": 0.17647058823529413,
+    "joint_similarity": 0.16428993036056902,
+    "progress": 0.5723270440251572
+  },
+  {
+    "path_index": 63,
+    "slider_position": 64,
+    "smiles": "CN1C(=O)CC2C=C(CC=N2)C1=O",
+    "selfies": "[C][N][C][Branch1_2][C][=O][C][C][C][=C][Branch1_1][Branch1_2][C][C][=N][Ring1][Branch1_2][C][Ring1][O][=O]",
+    "similarity_A": 0.14285714285714285,
+    "similarity_B": 0.19672131147540983,
+    "joint_similarity": 0.17326884695901196,
+    "progress": 0.5793103448275863
+  },
+  {
+    "path_index": 64,
+    "slider_position": 65,
+    "smiles": "CN1C(=O)NC(=O)C2NCCC=C21",
+    "selfies": "[C][N][C][Branch1_2][C][=O][N][C][Branch1_2][C][=O][C][N][C][C][C][=C][Ring1][Branch1_2][Ring1][N]",
+    "similarity_A": 0.11627906976744186,
+    "similarity_B": 0.1774193548387097,
+    "joint_similarity": 0.13006218790156182,
+    "progress": 0.6040868454661559
+  },
+  {
+    "path_index": 65,
+    "slider_position": 66,
+    "smiles": "CN1C(=O)N(C2C=CCC=N2)C1=O",
+    "selfies": "[C][N][C][Branch1_2][C][=O][N][Branch1_1][Branch2_2][C][C][=C][C][C][=N][Ring1][Branch1_2][C][Ring1][O][=O]",
+    "similarity_A": 0.12941176470588237,
+    "similarity_B": 0.19672131147540983,
+    "joint_similarity": 0.14458103898965038,
+    "progress": 0.6031933767001775
+  },
+  {
+    "path_index": 66,
+    "slider_position": 67,
+    "smiles": "CN1C(=O)N(C)C2C3CCN3N2C1=O",
+    "selfies": "[C][N][C][Branch1_2][C][=O][N][Branch1_1][C][C][C][C][C][C][N][Ring1][Ring2][N][Ring1][Branch1_2][C][Ring1][N][=O]",
+    "similarity_A": 0.12643678160919541,
+    "similarity_B": 0.20967741935483872,
+    "joint_similarity": 0.1287653247721212,
+    "progress": 0.6238279095421952
+  },
+  {
+    "path_index": 67,
+    "slider_position": 68,
+    "smiles": "CC1CCN2CN1C(=O)N(C)C2=O",
+    "selfies": "[C][C][C][C][N][C][N][Ring1][Branch1_2][C][Branch1_2][C][=O][N][Branch1_1][C][C][C][Ring1][Branch2_1][=O]",
+    "similarity_A": 0.11764705882352941,
+    "similarity_B": 0.2,
+    "joint_similarity": 0.11657986747178684,
+    "progress": 0.6296296296296297
+  },
+  {
+    "path_index": 68,
+    "slider_position": 69,
+    "smiles": "CN1C(=O)N2CC1CCC=NC2=O",
+    "selfies": "[C][N][C][Branch1_2][C][=O][N][C][C][Ring1][Branch1_2][C][C][C][=N][C][Ring1][Branch2_1][=O]",
+    "similarity_A": 0.11627906976744186,
+    "similarity_B": 0.19672131147540983,
+    "joint_similarity": 0.1159746746412142,
+    "progress": 0.6285018270401949
+  },
+  {
+    "path_index": 69,
+    "slider_position": 70,
+    "smiles": "CC1C(=O)N(C)C(=O)C2=C1N=CCC2",
+    "selfies": "[C][C][C][Branch1_2][C][=O][N][Branch1_1][C][C][C][Branch1_2][C][=O][C][=C][Ring1][Branch2_2][N][=C][C][C][Ring1][Branch1_2]",
+    "similarity_A": 0.12643678160919541,
+    "similarity_B": 0.22950819672131148,
+    "joint_similarity": 0.11427659075806869,
+    "progress": 0.6447856008470091
+  },
+  {
+    "path_index": 70,
+    "slider_position": 71,
+    "smiles": "CC1C=CN2CN1C(=O)N(C)C2=O",
+    "selfies": "[C][C][C][=C][N][C][N][Ring1][Branch1_2][C][Branch1_2][C][=O][N][Branch1_1][C][C][C][Ring1][Branch2_1][=O]",
+    "similarity_A": 0.11764705882352941,
+    "similarity_B": 0.22033898305084745,
+    "joint_similarity": 0.10159013653897343,
+    "progress": 0.6519174041297935
+  },
+  {
+    "path_index": 71,
+    "slider_position": 72,
+    "smiles": "CNCCC1CC=CN(C)C(=O)N1C",
+    "selfies": "[C][N][C][C][C][C][C][=C][N][Branch1_1][C][C][C][Branch1_2][C][=O][N][Ring1][Branch2_2][C]",
+    "similarity_A": 0.08888888888888889,
+    "similarity_B": 0.171875,
+    "joint_similarity": 0.07330805980227123,
+    "progress": 0.659121171770972
+  },
+  {
+    "path_index": 72,
+    "slider_position": 73,
+    "smiles": "CN1C(=O)C2NCCC=C2N(C)C1=O",
+    "selfies": "[C][N][C][Branch1_2][C][=O][C][N][C][C][C][=C][Ring1][Branch1_2][N][Branch1_1][C][C][C][Ring1][N][=O]",
+    "similarity_A": 0.11363636363636363,
+    "similarity_B": 0.22950819672131148,
+    "joint_similarity": 0.08579848947745113,
+    "progress": 0.6688382193268188
+  },
+  {
+    "path_index": 73,
+    "slider_position": 74,
+    "smiles": "CC1C(=O)N(C)C(=O)C2=C1N=CCN2",
+    "selfies": "[C][C][C][Branch1_2][C][=O][N][Branch1_1][C][C][C][Branch1_2][C][=O][C][=C][Ring1][Branch2_2][N][=C][C][N][Ring1][Branch1_2]",
+    "similarity_A": 0.11363636363636363,
+    "similarity_B": 0.22950819672131148,
+    "joint_similarity": 0.08579848947745113,
+    "progress": 0.6688382193268188
+  },
+  {
+    "path_index": 74,
+    "slider_position": 75,
+    "smiles": "Cn1c2c(c(=O)[nH]c1=O)NCC=N2",
+    "selfies": "[C][N][C][=C][Branch1_1][Branch2_3][C][Branch1_2][C][=O][NHexpl][C][Ring1][Branch1_3][=O][N][C][C][=N][Ring1][O]",
+    "similarity_A": 0.10344827586206896,
+    "similarity_B": 0.23728813559322035,
+    "joint_similarity": 0.05680415894735775,
+    "progress": 0.6963979416809605
+  },
+  {
+    "path_index": 75,
+    "slider_position": 76,
+    "smiles": "Cn1c(=O)c2cn(c1=O)CN=CC2",
+    "selfies": "[C][N][C][Branch1_2][C][=O][C][=C][N][Branch1_1][Branch1_1][C][Ring1][Branch1_3][=O][C][N][=C][C][Ring1][Branch2_2]",
+    "similarity_A": 0.12941176470588237,
+    "similarity_B": 0.30357142857142855,
+    "joint_similarity": 0.06564021697756284,
+    "progress": 0.7011159631246967
+  },
+  {
+    "path_index": 76,
+    "slider_position": 77,
+    "smiles": "CN1C=NC2C3=C(N3C(=O)C1)N2C",
+    "selfies": "[C][N][C][=N][C][C][=C][Branch1_1][O][N][Ring1][Ring1][C][Branch1_2][C][=O][C][Ring1][Branch2_3][N][Ring1][Branch2_1][C]",
+    "similarity_A": 0.10344827586206896,
+    "similarity_B": 0.23728813559322035,
+    "joint_similarity": 0.05680415894735775,
+    "progress": 0.6963979416809605
+  },
+  {
+    "path_index": 77,
+    "slider_position": 78,
+    "smiles": "CC1N(C)C=NC=C(C=O)C(=O)N1C",
+    "selfies": "[C][C][N][Branch1_1][C][C][C][=N][C][=C][Branch1_1][Ring1][C][=O][C][Branch1_2][C][=O][N][Ring1][N][C]",
+    "similarity_A": 0.0898876404494382,
+    "similarity_B": 0.23333333333333334,
+    "joint_similarity": 0.028504954452014626,
+    "progress": 0.7219003476245655
+  },
+  {
+    "path_index": 78,
+    "slider_position": 79,
+    "smiles": "CN1C=NC2=CC1N(C)C(=O)N2C=O",
+    "selfies": "[C][N][C][=N][C][=C][C][Ring1][Branch1_2][N][Branch1_1][C][C][C][Branch1_2][C][=O][N][Ring1][Branch2_1][C][=O]",
+    "similarity_A": 0.08888888888888889,
+    "similarity_B": 0.22950819672131148,
+    "joint_similarity": 0.029149355098212267,
+    "progress": 0.7208237986270023
+  },
+  {
+    "path_index": 79,
+    "slider_position": 80,
+    "smiles": "C=CC1NN2C(=O)N(C)C(=O)N(C)C12",
+    "selfies": "[C][=C][C][N][N][C][Branch1_2][C][=O][N][Branch1_1][C][C][C][Branch1_2][C][=O][N][Branch1_1][C][C][C][Ring1][N][Ring1][Branch2_3]",
+    "similarity_A": 0.07777777777777778,
+    "similarity_B": 0.21311475409836064,
+    "joint_similarity": 0.015927002893300662,
+    "progress": 0.7326236693800877
+  },
+  {
+    "path_index": 80,
+    "slider_position": 81,
+    "smiles": "CN1C(=O)N(C)C2CNN2C1=O",
+    "selfies": "[C][N][C][Branch1_2][C][=O][N][Branch1_1][C][C][C][C][N][N][Ring1][Ring2][C][Ring1][Branch2_3][=O]",
+    "similarity_A": 0.08235294117647059,
+    "similarity_B": 0.23214285714285715,
+    "joint_similarity": 0.011765258303926036,
+    "progress": 0.7381429525718103
+  },
+  {
+    "path_index": 81,
+    "slider_position": 82,
+    "smiles": "CN1C(=O)N(C)C2N=CCNN2C1=O",
+    "selfies": "[C][N][C][Branch1_2][C][=O][N][Branch1_1][C][C][C][N][=C][C][N][N][Ring1][Branch1_2][C][Ring1][N][=O]",
+    "similarity_A": 0.08888888888888889,
+    "similarity_B": 0.25,
+    "joint_similarity": 0.013140496399176995,
+    "progress": 0.7377049180327868
+  },
+  {
+    "path_index": 82,
+    "slider_position": 83,
+    "smiles": "C=C1NN2C(=O)N(C)C(=O)N(C)C12",
+    "selfies": "[C][=C][N][N][C][Branch1_2][C][=O][N][Branch1_1][C][C][C][Branch1_2][C][=O][N][Branch1_1][C][C][C][Ring1][N][Ring1][Branch2_3]",
+    "similarity_A": 0.08045977011494253,
+    "similarity_B": 0.24561403508771928,
+    "joint_similarity": -0.0033559784277328595,
+    "progress": 0.7532467532467532
+  },
+  {
+    "path_index": 83,
+    "slider_position": 84,
+    "smiles": "CC1NN2C(=O)N(C)C(=O)N(C)C12",
+    "selfies": "[C][C][N][N][C][Branch1_2][C][=O][N][Branch1_1][C][C][C][Branch1_2][C][=O][N][Branch1_1][C][C][C][Ring1][N][Ring1][Branch2_3]",
+    "similarity_A": 0.08045977011494253,
+    "similarity_B": 0.24561403508771928,
+    "joint_similarity": -0.0033559784277328595,
+    "progress": 0.7532467532467532
+  },
+  {
+    "path_index": 84,
+    "slider_position": 85,
+    "smiles": "CN1C(=O)c2c(ncn2C)N(C)C1O",
+    "selfies": "[C][N][C][Branch1_2][C][=O][C][=C][Branch1_1][Branch1_3][N][=C][N][Ring1][Branch1_1][C][N][Branch1_1][C][C][C][Ring1][N][O]",
+    "similarity_A": 0.11494252873563218,
+    "similarity_B": 0.37037037037037035,
+    "joint_similarity": -0.020348464386303253,
+    "progress": 0.7631578947368421
+  },
+  {
+    "path_index": 85,
+    "slider_position": 86,
+    "smiles": "CCCN1C(=O)c2c(ncn2C)N(C)C1C",
+    "selfies": "[C][C][C][N][C][Branch1_2][C][=O][C][=C][Branch1_1][Branch1_3][N][=C][N][Ring1][Branch1_1][C][N][Branch1_1][C][C][C][Ring1][N][C]",
+    "similarity_A": 0.08421052631578947,
+    "similarity_B": 0.3114754098360656,
+    "joint_similarity": -0.047260811988415634,
+    "progress": 0.7871783689489752
+  },
+  {
+    "path_index": 86,
+    "slider_position": 87,
+    "smiles": "CCN1C(=O)c2c(ncn2C)N(C)C1C",
+    "selfies": "[C][C][N][C][Branch1_2][C][=O][C][=C][Branch1_1][Branch1_3][N][=C][N][Ring1][Branch1_1][C][N][Branch1_1][C][C][C][Ring1][N][C]",
+    "similarity_A": 0.08695652173913043,
+    "similarity_B": 0.3275862068965517,
+    "joint_similarity": -0.05368695948220558,
+    "progress": 0.7902350813743219
+  },
+  {
+    "path_index": 87,
+    "slider_position": 88,
+    "smiles": "C=C1N(CC)C(=O)c2c(ncn2C)N1C",
+    "selfies": "[C][=C][N][Branch1_1][Ring1][C][C][C][Branch1_2][C][=O][C][=C][Branch1_1][Branch1_3][N][=C][N][Ring1][Branch1_1][C][N][Ring1][=N][C]",
+    "similarity_A": 0.08695652173913043,
+    "similarity_B": 0.3508771929824561,
+    "joint_similarity": -0.07284143320502247,
+    "progress": 0.8013937282229965
+  },
+  {
+    "path_index": 88,
+    "slider_position": 89,
+    "smiles": "CN1CN(C)c2ncn(C)c2C1=O",
+    "selfies": "[C][N][C][N][Branch1_1][C][C][C][N][=C][N][Branch1_1][C][C][C][Expl=Ring1][Branch1_2][C][Ring1][O][=O]",
+    "similarity_A": 0.09195402298850575,
+    "similarity_B": 0.38461538461538464,
+    "joint_similarity": -0.08841398916199833,
+    "progress": 0.8070500927643784
+  },
+  {
+    "path_index": 89,
+    "slider_position": 90,
+    "smiles": "C=C1N(C)C(=O)c2c(ncn2C)N1C",
+    "selfies": "[C][=C][N][Branch1_1][C][C][C][Branch1_2][C][=O][C][=C][Branch1_1][Branch1_3][N][=C][N][Ring1][Branch1_1][C][N][Ring1][N][C]",
+    "similarity_A": 0.0898876404494382,
+    "similarity_B": 0.39622641509433965,
+    "joint_similarity": -0.1033389295707752,
+    "progress": 0.8150894025294374
+  },
+  {
+    "path_index": 90,
+    "slider_position": 91,
+    "smiles": "CC1N(C)C(=O)c2c(ncn2C)N1C",
+    "selfies": "[C][C][N][Branch1_1][C][C][C][Branch1_2][C][=O][C][=C][Branch1_1][Branch1_3][N][=C][N][Ring1][Branch1_1][C][N][Ring1][N][C]",
+    "similarity_A": 0.0898876404494382,
+    "similarity_B": 0.37037037037037035,
+    "joint_similarity": -0.08171296989259114,
+    "progress": 0.8047016274864376
+  },
+  {
+    "path_index": 91,
+    "slider_position": 92,
+    "smiles": "CC1C=Nc2c1c(=O)n(C)c(=O)n2C",
+    "selfies": "[C][C][C][=N][C][=C][Ring1][Branch1_1][C][Branch1_2][C][=O][N][Branch1_1][C][C][C][Branch1_2][C][=O][N][Ring1][Branch2_2][C]",
+    "similarity_A": 0.10227272727272728,
+    "similarity_B": 0.45098039215686275,
+    "joint_similarity": -0.11821111772101353,
+    "progress": 0.815142972211035
+  },
+  {
+    "path_index": 92,
+    "slider_position": 93,
+    "smiles": "CN1CNc2c1c(=O)n(C)c(=O)n2C",
+    "selfies": "[C][N][C][N][C][=C][Ring1][Branch1_1][C][Branch1_2][C][=O][N][Branch1_1][C][C][C][Branch1_2][C][=O][N][Ring1][Branch2_2][C]",
+    "similarity_A": 0.0898876404494382,
+    "similarity_B": 0.45098039215686275,
+    "joint_similarity": -0.15001834981828016,
+    "progress": 0.8338085539714869
+  },
+  {
+    "path_index": 93,
+    "slider_position": 94,
+    "smiles": "C=C(C(=O)N(C)C(N)=O)N(C)C=N",
+    "selfies": "[C][=C][Branch1_1][=C][C][Branch1_2][C][=O][N][Branch1_1][C][C][C][Branch1_1][C][N][=O][N][Branch1_1][C][C][C][=N]",
+    "similarity_A": 0.01098901098901099,
+    "similarity_B": 0.06153846153846154,
+    "joint_similarity": -0.022778101716877223,
+    "progress": 0.8484848484848485
+  },
+  {
+    "path_index": 94,
+    "slider_position": 95,
+    "smiles": "Cn1cnc2c1c(=O)[nH]c(=O)n2C",
+    "selfies": "[C][N][C][=N][C][=C][Ring1][Branch1_1][C][Branch1_2][C][=O][NHexpl][C][Branch1_2][C][=O][N][Ring1][Branch2_1][C]",
+    "similarity_A": 0.09195402298850575,
+    "similarity_B": 0.5652173913043478,
+    "joint_similarity": -0.24568959886629016,
+    "progress": 0.8600760456273764
+  },
+  {
+    "path_index": 95,
+    "slider_position": 96,
+    "smiles": "Cn1cnc2c1c(=O)n(CO)c(=O)n2C",
+    "selfies": "[C][N][C][=N][C][=C][Ring1][Branch1_1][C][Branch1_2][C][=O][N][Branch1_1][Ring1][C][O][C][Branch1_2][C][=O][N][Ring1][Branch2_3][C]",
+    "similarity_A": 0.0989010989010989,
+    "similarity_B": 0.6739130434782609,
+    "joint_similarity": -0.3270367831264676,
+    "progress": 0.8720247295208655
+  },
+  {
+    "path_index": 96,
+    "slider_position": 97,
+    "smiles": "CCn1c(=O)c2c(ncn2C)n(C)c1=O",
+    "selfies": "[C][C][N][C][Branch1_2][C][=O][C][=C][Branch1_1][Branch1_3][N][=C][N][Ring1][Branch1_1][C][N][Branch1_1][C][C][C][Ring1][N][=O]",
+    "similarity_A": 0.08695652173913043,
+    "similarity_B": 0.7111111111111111,
+    "joint_similarity": -0.39712616984630894,
+    "progress": 0.8910411622276029
+  },
+  {
+    "path_index": 97,
+    "slider_position": 98,
+    "smiles": "Cn1cnc2c1c(=O)n(CN)c(=O)n2C",
+    "selfies": "[C][N][C][=N][C][=C][Ring1][Branch1_1][C][Branch1_2][C][=O][N][Branch1_1][Ring1][C][N][C][Branch1_2][C][=O][N][Ring1][Branch2_3][C]",
+    "similarity_A": 0.08695652173913043,
+    "similarity_B": 0.6739130434782609,
+    "joint_similarity": -0.3611446432974437,
+    "progress": 0.8857142857142857
+  },
+  {
+    "path_index": 98,
+    "slider_position": 99,
+    "smiles": "Cn1c(=O)c2c(ncn2N)n(C)c1=O",
+    "selfies": "[C][N][C][Branch1_2][C][=O][C][=C][Branch1_1][Branch1_3][N][=C][N][Ring1][Branch1_1][N][N][Branch1_1][C][C][C][Ring1][N][=O]",
+    "similarity_A": 0.0898876404494382,
+    "similarity_B": 0.7209302325581395,
+    "joint_similarity": -0.39812672787627656,
+    "progress": 0.8891395423783436
+  },
+  {
+    "path_index": 99,
+    "slider_position": 100,
+    "smiles": "Cn1c(=O)c2c(ncn2C)n(C)c1=O",
+    "selfies": "[C][N][C][Branch1_2][C][=O][C][=C][Branch1_1][Branch1_3][N][=C][N][Ring1][Branch1_1][C][N][Branch1_1][C][C][C][Ring1][N][=O]",
+    "similarity_A": 0.0898876404494382,
+    "similarity_B": 1.0,
+    "joint_similarity": -0.6873091819167463,
+    "progress": 0.9175257731958762
+  }
+]

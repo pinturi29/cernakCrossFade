@@ -1,0 +1,39 @@
+{
+  "molecule_a": "Morphine",
+  "molecule_b": "Caffeine",
+  "seed": 42,
+  "generator": "STONED-SELFIES; similarity-selected computational intermediates",
+  "reference_sha256": "610770e331cb2ad73039d53733435bee33ffcc859688df7447e24d7282dc769a",
+  "tracks": [
+    {
+      "t": 0.25,
+      "smiles": "CCCN1CC2(C)c3cc4ccc3CC1C2C(OOO)=C4",
+      "key": "G",
+      "bpm": 124,
+      "wav": "t025_warm_house.wav",
+      "seconds": 33.467732426303854,
+      "peak": 0.7254207134246826,
+      "core_midi_roundtrip_verified": true
+    },
+    {
+      "t": 0.5,
+      "smiles": "Cc1cnn(C)c2c3oc1C(N)N(C=2)CCC=3",
+      "key": "G",
+      "bpm": 124,
+      "wav": "t050_warm_house.wav",
+      "seconds": 33.467732426303854,
+      "peak": 0.7097249031066895,
+      "core_midi_roundtrip_verified": true
+    },
+    {
+      "t": 0.75,
+      "smiles": "Cn1c2c(c(=O)[nH]c1=O)NCC=N2",
+      "key": "G",
+      "bpm": 124,
+      "wav": "t075_warm_house.wav",
+      "seconds": 33.467732426303854,
+      "peak": 0.7138221263885498,
+      "core_midi_roundtrip_verified": true
+    }
+  ]
+}

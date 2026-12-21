@@ -1,0 +1,22 @@
+[
+  {
+    "t": 0.0,
+    "smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1"
+  },
+  {
+    "t": 0.45,
+    "smiles": "C#CC1C=CNC2(CC2)NC=C1C1C2=COC=C1C2(C)OC"
+  },
+  {
+    "t": 0.5,
+    "smiles": "CN=C=Cc1ncnc(NC2=CC(C)C(F)=CC2)c1COOC1CCNCC1"
+  },
+  {
+    "t": 0.55,
+    "smiles": "C=C=C(O)Nc1ccc(NC2CC=C(OC=C(C=NO)C(=O)CC)C(C=C)C=N2)nc1"
+  },
+  {
+    "t": 1.0,
+    "smiles": "CC(=O)c1c(C)c2cnc(Nc3ccc(N4CCNCC4)cn3)nc2n(C2CCCC2)c1=O"
+  }
+]

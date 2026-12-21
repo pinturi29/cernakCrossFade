@@ -1,0 +1,44 @@
+[
+  {
+    "intermediate": "t025",
+    "file": "t025/listening_mix.wav",
+    "seconds": 35.91111111111111,
+    "integrated_lufs": -16.19,
+    "true_peak_dbtp": -1.47,
+    "stem_rms_targets": {
+      "melody": 0.045,
+      "bass": 0.04,
+      "chords": 0.022,
+      "arpeggio": 0.018,
+      "drums": 0.06
+    }
+  },
+  {
+    "intermediate": "t050",
+    "file": "t050/listening_mix.wav",
+    "seconds": 35.91111111111111,
+    "integrated_lufs": -16.11,
+    "true_peak_dbtp": -1.48,
+    "stem_rms_targets": {
+      "melody": 0.045,
+      "bass": 0.04,
+      "chords": 0.022,
+      "arpeggio": 0.018,
+      "drums": 0.06
+    }
+  },
+  {
+    "intermediate": "t075",
+    "file": "t075/listening_mix.wav",
+    "seconds": 35.91111111111111,
+    "integrated_lufs": -16.19,
+    "true_peak_dbtp": -1.47,
+    "stem_rms_targets": {
+      "melody": 0.045,
+      "bass": 0.04,
+      "chords": 0.022,
+      "arpeggio": 0.018,
+      "drums": 0.06
+    }
+  }
+]

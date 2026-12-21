@@ -120,6 +120,23 @@ images = result["images"]
 stats = result["stats"]
 
 st.divider()
+st.subheader("Crossfade checkpoints")
+st.caption(
+    "Generated structures at the five reference positions. These are algorithm outputs; "
+    "an exact match to an external reference requires its intermediate SMILES."
+)
+checkpoint_positions = [0, 25, 50, 75, 100]
+checkpoint_frames = [path[slider_to_index(t)] for t in checkpoint_positions]
+for row_positions in ([0, 1, 2], [3, 4]):
+    for col, checkpoint in zip(st.columns(3), row_positions):
+        t = checkpoint_positions[checkpoint]
+        checkpoint_frame = checkpoint_frames[checkpoint]
+        with col:
+            st.image(images[slider_to_index(t)], use_container_width=True)
+            st.markdown(f"**t = {t / 100:g}**")
+            st.code(checkpoint_frame.smiles, language=None)
+
+st.divider()
 st.markdown("### Current molecule")
 st.caption(
     "Computational intermediate -- structurally valid per RDKit/SELFIES, "
@@ -171,6 +188,16 @@ with st.expander("Generation details"):
 
 st.divider()
 st.markdown("### Export")
+
+checkpoint_grid = grid_image(
+    [f.smiles for f in checkpoint_frames],
+    legends=[f"t = {t / 100:g}" for t in checkpoint_positions],
+    mols_per_row=3,
+)
+st.download_button(
+    "Export five checkpoints (PNG)", data=checkpoint_grid,
+    file_name="crossfade_checkpoints.png", mime="image/png",
+)
 
 export_col1, export_col2, export_col3 = st.columns(3)
 

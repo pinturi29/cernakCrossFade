@@ -1,5 +1,63 @@
 # STONED Molecular Crossfade
 
+## Layered music for three intermediates
+
+From the repository root:
+
+```bash
+samples_venv/bin/python stoned_crossfade/render_layered.py
+```
+
+This reads `outputs/gefitinib-palbociclib/checkpoints.json` and renders only
+the t=0.25, 0.50, and 0.75 molecules. Supply `--checkpoints PATH` for another
+checkpoint file, and optionally `--bpm 124 --bars 16`. Each input record
+must contain `t` and `smiles`. It sonifies the supplied structures; it does
+not replace or regenerate those molecular intermediates.
+
+Outputs are in `outputs/gefitinib-palbociclib/layered_music/`:
+
+- `t025/`, `t050/`, `t075/`: full WAV mix, multitrack MIDI, five WAV/MIDI
+  stems, protected monophonic core MIDI, and complete encoding JSON.
+- `reference.json`: dataset SHA-256, RDKit version, 32-token vocabulary,
+  original key calibration, and p01/p05/p50/p95/p99 descriptor percentiles.
+- `manifest.json`: structures, modes, beat families, tempo, durations,
+  stem/master gains, and MIDI round-trip validation status.
+- `three_intermediates.zip`: all three sets of music files and metadata.
+
+The protected melody uses the original notebook's frequency-ranked SELFIES
+token shifts and six-property-sum key mapping. Each token is an eighth note;
+the full monophonic motif is retained and repeated only when it fits in full.
+The exported `protected_core.mid`, together with the key and vocabulary,
+decodes back to the standardized input structure. Arrangement modes never
+retune that protected lane. This is not a claim that arbitrary mixed audio
+or accompaniment MIDI can be decoded into molecules.
+
+The other four layers implement the supplied SAMPLES-Live design brief:
+bass, sustained synth chords, synth arpeggio, and General MIDI drums. Raw
+RDKit descriptors are scaled to the bundled reference dataset's 5th–95th
+percentiles. LOW/MID/HIGH property channels drive bass/body, articulation,
+and detail. Fsp3 selects the accompaniment mode; descriptors select one of
+six constrained beat families and control swing, percussion, fills, and
+density. Drum variations use SHA-256 deterministic sampling; the first kick
+and snare backbeats remain protected. All tracks share a 124 BPM grid.
+
+The 16-bar musical section is approximately 31 seconds, followed by a
+FluidSynth release/reverb tail. WAV stems use FatBoy; the complete mix is a
+documented weighted stem sum with peak headroom, exported as 24-bit PCM.
+MIDI keeps melody, bass, chords, arpeggio, and drums on separate channels.
+
+These accompaniment rules are a new descriptor-sonification prototype,
+not a reproduction of a trained MusicVAE or a perceptually validated
+chemical similarity metric. Hardware, desktop UI, retrieval, and MusicVAE
+are outside this music-only workflow.
+
+Focused checks:
+
+```bash
+cd stoned_crossfade
+../samples_venv/bin/python -m pytest tests/test_layered_music.py -q
+```
+
 A slider-driven molecular "crossfade" between two arbitrary molecules, built on the
 STONED-SELFIES chemical-path algorithm:
 

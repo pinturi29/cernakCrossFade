@@ -1,0 +1,57 @@
+[
+  {
+    "t": 0.0,
+    "smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+    "similarity_A": 1.0,
+    "similarity_B": 0.1858974358974359,
+    "key": "G",
+    "bpm": 120,
+    "token_count": 46,
+    "midi": "t000.mid",
+    "wav": "t000.wav"
+  },
+  {
+    "t": 0.25,
+    "smiles": "C=C1C=C(Cl)C(C)=C1N1N=CN=C2C=C1C(OCCCN1CCOCC1OC)CC2",
+    "similarity_A": 0.23943661971830985,
+    "similarity_B": 0.15286624203821655,
+    "key": "G",
+    "bpm": 120,
+    "token_count": 45,
+    "midi": "t025.mid",
+    "wav": "t025.wav"
+  },
+  {
+    "t": 0.5,
+    "smiles": "CCCCn1c(=O)c(CC)c(OC)c2cnc(NC3=CC=C(N4CCNCC4)CN3)nc21",
+    "similarity_A": 0.2214765100671141,
+    "similarity_B": 0.35507246376811596,
+    "key": "G",
+    "bpm": 120,
+    "token_count": 53,
+    "midi": "t050.mid",
+    "wav": "t050.wav"
+  },
+  {
+    "t": 0.75,
+    "smiles": "CCc1ccc(Nc2ncc3cc(C(C)=O)c(=O)n(C4CCCC4)c3n2)nc1",
+    "similarity_A": 0.19718309859154928,
+    "similarity_B": 0.5350877192982456,
+    "key": "G",
+    "bpm": 120,
+    "token_count": 49,
+    "midi": "t075.mid",
+    "wav": "t075.wav"
+  },
+  {
+    "t": 1.0,
+    "smiles": "CC(=O)c1c(C)c2cnc(Nc3ccc(N4CCNCC4)cn3)nc2n(C2CCCC2)c1=O",
+    "similarity_A": 0.1858974358974359,
+    "similarity_B": 1.0,
+    "key": "G",
+    "bpm": 120,
+    "token_count": 56,
+    "midi": "t100.mid",
+    "wav": "t100.wav"
+  }
+]

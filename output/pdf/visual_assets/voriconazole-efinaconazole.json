@@ -1,0 +1,32 @@
+[
+  {
+    "t": 0.0,
+    "smiles": "C[C@@H](c1ncncc1F)[C@](O)(Cn1cncn1)c1ccc(F)cc1F",
+    "similarity_A": 1.0,
+    "similarity_B": 0.5217391304347826
+  },
+  {
+    "t": 0.25,
+    "smiles": "CN=CN=CNCC(O)(Oc1ncncc1F)c1ccc(F)cc1F",
+    "similarity_A": 0.42857142857142855,
+    "similarity_B": 0.308411214953271
+  },
+  {
+    "t": 0.5,
+    "smiles": "CC(F)C(O)(Cn1cncn1)c1ccc(F)cc1F",
+    "similarity_A": 0.6486486486486487,
+    "similarity_B": 0.6266666666666667
+  },
+  {
+    "t": 0.75,
+    "smiles": "C=NC=CN=CC(O)(CCCC1CC(=C)CCN1)c1ccc(F)cc1F",
+    "similarity_A": 0.2222222222222222,
+    "similarity_B": 0.3
+  },
+  {
+    "t": 1.0,
+    "smiles": "C=C1CCN([C@H](C)[C@](O)(Cn2cncn2)c2ccc(F)cc2F)CC1",
+    "similarity_A": 0.5217391304347826,
+    "similarity_B": 1.0
+  }
+]

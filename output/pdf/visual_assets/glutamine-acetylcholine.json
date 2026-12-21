@@ -1,0 +1,32 @@
+[
+  {
+    "t": 0.0,
+    "smiles": "NC(=O)CC[C@H](N)C(=O)O",
+    "similarity_A": 1.0,
+    "similarity_B": 0.1111111111111111
+  },
+  {
+    "t": 0.25,
+    "smiles": "NC(=O)CCNCO",
+    "similarity_A": 0.3142857142857143,
+    "similarity_B": 0.12195121951219512
+  },
+  {
+    "t": 0.5,
+    "smiles": "C=C(O)CCOCC(C)=O",
+    "similarity_A": 0.21428571428571427,
+    "similarity_B": 0.21428571428571427
+  },
+  {
+    "t": 0.75,
+    "smiles": "CC[N+](C)(O)NCO",
+    "similarity_A": 0.07142857142857142,
+    "similarity_B": 0.15384615384615385
+  },
+  {
+    "t": 1.0,
+    "smiles": "CC(=O)OCC[N+](C)(C)C",
+    "similarity_A": 0.1111111111111111,
+    "similarity_B": 1.0
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 5288826,
+        "SMILES": "CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)O)O[C@H]3[C@H](C=C4)O"
+      },
+      {
+        "CID": 2519,
+        "SMILES": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C"
+      }
+    ]
+  }
+}

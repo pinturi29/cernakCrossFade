@@ -23485,6 +23485,9 @@ getContext().destination;
 getContext().listener;
 getContext().draw;
 getContext();
+function loaded() {
+  return ToneAudioBuffer.loaded();
+}
 const API = "http://localhost:8000";
 async function post(path, body) {
   const res = await fetch(`${API}${path}`, {
@@ -23506,6 +23509,9 @@ async function crossfade(smiles_a, smiles_b, t2) {
 }
 async function mix$1(smiles, low, mid, high) {
   return post("/mix", { smiles, low, mid, high });
+}
+async function mixCrossfade(smiles_a, smiles_b, t2, low, mid, high) {
+  return post("/mix_crossfade", { smiles_a, smiles_b, t: t2, low, mid, high });
 }
 async function health() {
   const res = await fetch(`${API}/health`);
@@ -36674,7 +36680,7 @@ function MoleculeCanvas({ smiles, width = 300, height = 200 }) {
   reactExports.useEffect(() => {
     if (!smiles || !canvasRef.current) return;
     try {
-      const drawer = new SmilesDrawerNS.SvgDrawer({ width, height });
+      const drawer = new SmilesDrawerNS.Drawer({ width, height });
       SmilesDrawerNS.parse(
         smiles,
         (tree) => {
@@ -36683,7 +36689,7 @@ function MoleculeCanvas({ smiles, width = 300, height = 200 }) {
         (_err) => {
         }
       );
-    } catch (e) {
+    } catch (_e) {
     }
   }, [smiles, width, height]);
   return /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -36855,7 +36861,7 @@ function Deck({
             height: 160
           }
         ) }),
-        state && /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex gap-3 justify-center", children: [
+        state && /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex gap-2 justify-center flex-wrap", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsxs(
             "span",
             {
@@ -36874,8 +36880,39 @@ function Deck({
               style: { background: "#4488ff22", color: "#4488ff" },
               children: state.result.beat_family
             }
+          ),
+          state.result.mode && /* @__PURE__ */ jsxRuntimeExports.jsx(
+            "span",
+            {
+              className: "px-2 py-0.5 rounded text-xs font-mono",
+              style: { background: "#aa44ff22", color: "#aa44ff" },
+              children: state.result.mode
+            }
           )
         ] }),
+        state?.result.channels && /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "flex gap-2 justify-center", children: [
+          { label: "LOW", val: state.result.channels.low, color: "#ff8844" },
+          { label: "MID", val: state.result.channels.mid, color: "#ffcc44" },
+          { label: "HIGH", val: state.result.channels.high, color: "#44aaff" }
+        ].map(({ label: label2, val, color }) => /* @__PURE__ */ jsxRuntimeExports.jsxs(
+          "div",
+          {
+            className: "flex flex-col items-center px-2 py-1 rounded text-xs",
+            style: { background: "#1a1a1a", border: `1px solid ${color}44` },
+            children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { style: { color: "#555" }, children: label2 }),
+              /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "w-10 h-1 rounded-full mt-1 mb-0.5", style: { background: "#333" }, children: /* @__PURE__ */ jsxRuntimeExports.jsx(
+                "div",
+                {
+                  className: "h-full rounded-full",
+                  style: { width: `${Math.min(1, val) * 100}%`, background: color }
+                }
+              ) }),
+              /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-mono", style: { color }, children: val.toFixed(2) })
+            ]
+          },
+          label2
+        )) }),
         state && /* @__PURE__ */ jsxRuntimeExports.jsx(
           DescriptorBars,
           {
@@ -37008,7 +37045,7 @@ function Mixer({
             className: "px-4 py-2 rounded text-center",
             style: { background: "#0d0d0d", border: "1px solid #222" },
             children: [
-              /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "text-2xl font-mono font-bold", style: { color: "#00ff88" }, children: "128" }),
+              /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "text-2xl font-mono font-bold", style: { color: "#00ff88" }, children: "124" }),
               /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "text-xs font-mono", style: { color: "#555" }, children: "BPM" })
             ]
           }
@@ -37183,6 +37220,135 @@ function CrossfadeMolecule({ result, t: t2 }) {
     }
   );
 }
+const STORAGE_KEY = "z1_mapping";
+const CONTROLS = ["crossfader", "eqLow", "eqMid", "eqHigh", "volumeA", "volumeB"];
+const CONTROL_LABELS = {
+  crossfader: "Crossfader",
+  eqLow: "EQ Low",
+  eqMid: "EQ Mid",
+  eqHigh: "EQ High",
+  volumeA: "Vol A",
+  volumeB: "Vol B"
+};
+function MidiLearn({ onMapping }) {
+  const [mapping, setMapping] = reactExports.useState(() => {
+    try {
+      return JSON.parse(localStorage.getItem(STORAGE_KEY) ?? "{}");
+    } catch {
+      return {};
+    }
+  });
+  const [learning, setLearning] = reactExports.useState(null);
+  const [midiReady, setMidiReady] = reactExports.useState(false);
+  const [deviceName, setDeviceName] = reactExports.useState("No MIDI device");
+  const accessRef = reactExports.useRef(null);
+  reactExports.useEffect(() => {
+    onMapping(mapping);
+  }, [mapping, onMapping]);
+  reactExports.useEffect(() => {
+    if (!navigator.requestMIDIAccess) return;
+    navigator.requestMIDIAccess().then((access) => {
+      accessRef.current = access;
+      setMidiReady(true);
+      const inputs = Array.from(access.inputs.values());
+      if (inputs.length > 0) setDeviceName(inputs[0].name ?? "MIDI device");
+      access.onstatechange = () => {
+        const ins = Array.from(access.inputs.values());
+        setDeviceName(ins[0]?.name ?? "No MIDI device");
+      };
+    }).catch(() => {
+    });
+  }, []);
+  const learnTarget = reactExports.useRef(null);
+  learnTarget.current = learning;
+  const handleMidiMessage = reactExports.useCallback((e) => {
+    if (!e.data) return;
+    const [status, cc2] = Array.from(e.data);
+    const isCC = (status & 240) === 176;
+    if (!isCC || learnTarget.current === null) return;
+    const target = learnTarget.current;
+    setMapping((prev) => {
+      const next = { ...prev, [target]: cc2 };
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+      return next;
+    });
+    setLearning(null);
+  }, []);
+  reactExports.useEffect(() => {
+    if (!midiReady || !accessRef.current) return;
+    const inputs = Array.from(accessRef.current.inputs.values());
+    inputs.forEach((input2) => {
+      input2.onmidimessage = handleMidiMessage;
+    });
+    return () => {
+      inputs.forEach((input2) => {
+        input2.onmidimessage = null;
+      });
+    };
+  }, [midiReady, handleMidiMessage]);
+  function clearMapping(key) {
+    setMapping((prev) => {
+      const next = { ...prev };
+      delete next[key];
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+      return next;
+    });
+  }
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs(
+    "div",
+    {
+      className: "flex flex-col gap-3 p-3 rounded-xl",
+      style: { background: "#111111", border: "1px solid #222222" },
+      children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-center justify-between", children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-xs font-mono font-bold tracking-widest", style: { color: "#00ff88" }, children: "MIDI LEARN" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-xs font-mono", style: { color: midiReady ? "#00ff88" : "#555" }, children: midiReady ? deviceName : "Web MIDI unavailable" })
+        ] }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "grid grid-cols-3 gap-2", children: CONTROLS.map((key) => {
+          const isLearning = learning === key;
+          const cc2 = mapping[key];
+          return /* @__PURE__ */ jsxRuntimeExports.jsxs(
+            "div",
+            {
+              className: "flex flex-col items-center gap-1 p-2 rounded",
+              style: { background: "#0d0d0d", border: `1px solid ${isLearning ? "#00ff88" : "#222"}` },
+              children: [
+                /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-xs font-mono", style: { color: "#888" }, children: CONTROL_LABELS[key] }),
+                /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-xs font-mono", style: { color: cc2 !== void 0 ? "#00ff88" : "#333" }, children: cc2 !== void 0 ? `CC${cc2}` : "—" }),
+                /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex gap-1", children: [
+                  /* @__PURE__ */ jsxRuntimeExports.jsx(
+                    "button",
+                    {
+                      onClick: () => setLearning(isLearning ? null : key),
+                      disabled: !midiReady,
+                      className: "px-2 py-0.5 rounded text-xs font-mono transition-all duration-150 disabled:opacity-30",
+                      style: {
+                        background: isLearning ? "#00ff88" : "#1a1a1a",
+                        color: isLearning ? "#000" : "#00ff88",
+                        border: "1px solid #00ff8844"
+                      },
+                      children: isLearning ? "MOVE" : "LEARN"
+                    }
+                  ),
+                  cc2 !== void 0 && /* @__PURE__ */ jsxRuntimeExports.jsx(
+                    "button",
+                    {
+                      onClick: () => clearMapping(key),
+                      className: "px-1.5 py-0.5 rounded text-xs font-mono",
+                      style: { background: "#1a1a1a", color: "#ff4444", border: "1px solid #ff444422" },
+                      children: "×"
+                    }
+                  )
+                ] })
+              ]
+            },
+            key
+          );
+        }) })
+      ]
+    }
+  );
+}
 function App() {
   const [deckA, setDeckA] = reactExports.useState(null);
   const [deckB, setDeckB] = reactExports.useState(null);
@@ -37193,8 +37359,18 @@ function App() {
   const [eqHigh, setEqHigh] = reactExports.useState(1);
   const [backendReady, setBackendReady] = reactExports.useState(false);
   const [backendStatus, setBackendStatus] = reactExports.useState("Connecting...");
+  const [showMidi, setShowMidi] = reactExports.useState(false);
+  const midiMappingRef = reactExports.useRef({});
   const playerARef = reactExports.useRef(null);
   const playerBRef = reactExports.useRef(null);
+  const crossfadeTRef = reactExports.useRef(crossfadeT);
+  const eqLowRef = reactExports.useRef(eqLow);
+  const eqMidRef = reactExports.useRef(eqMid);
+  const eqHighRef = reactExports.useRef(eqHigh);
+  crossfadeTRef.current = crossfadeT;
+  eqLowRef.current = eqLow;
+  eqMidRef.current = eqMid;
+  eqHighRef.current = eqHigh;
   reactExports.useEffect(() => {
     let active = true;
     let timer;
@@ -37239,6 +37415,51 @@ function App() {
       }
     }
   }, [crossfadeT]);
+  const handleMidiMapping = reactExports.useCallback((mapping) => {
+    midiMappingRef.current = mapping;
+  }, []);
+  reactExports.useEffect(() => {
+    if (!navigator.requestMIDIAccess) return;
+    navigator.requestMIDIAccess().then((access) => {
+      function onMessage(e) {
+        if (!e.data) return;
+        const [status, cc2, value] = Array.from(e.data);
+        if ((status & 240) !== 176) return;
+        const m2 = midiMappingRef.current;
+        const norm = value / 127;
+        if (cc2 === m2.crossfader) setCrossfadeT(norm);
+        else if (cc2 === m2.eqLow) setEqLow(norm * 2);
+        else if (cc2 === m2.eqMid) setEqMid(norm * 2);
+        else if (cc2 === m2.eqHigh) setEqHigh(norm * 2);
+        else if (cc2 === m2.volumeA) {
+          setDeckA((prev) => prev ? { ...prev, volume: norm } : prev);
+          if (playerARef.current) {
+            try {
+              playerARef.current.volume.value = gainToDb(Math.max(1e-3, norm * (1 - crossfadeTRef.current)));
+            } catch {
+            }
+          }
+        } else if (cc2 === m2.volumeB) {
+          setDeckB((prev) => prev ? { ...prev, volume: norm } : prev);
+          if (playerBRef.current) {
+            try {
+              playerBRef.current.volume.value = gainToDb(Math.max(1e-3, norm * crossfadeTRef.current));
+            } catch {
+            }
+          }
+        }
+      }
+      Array.from(access.inputs.values()).forEach((input2) => {
+        input2.onmidimessage = onMessage;
+      });
+      access.onstatechange = () => {
+        Array.from(access.inputs.values()).forEach((input2) => {
+          input2.onmidimessage = onMessage;
+        });
+      };
+    }).catch(() => {
+    });
+  }, []);
   const crossfadeTimer = reactExports.useRef(null);
   const fetchCrossfade = reactExports.useCallback(
     async (smilesA, smilesB, t2) => {
@@ -37267,8 +37488,21 @@ function App() {
     const state = deck === "A" ? deckA : deckB;
     if (!state) return;
     try {
-      const res = await mix$1(state.result.smiles, eqLow, eqMid, eqHigh);
-      const wavUrl = "file://" + res.wav;
+      let wavUrl;
+      if (deckA?.result && deckB?.result) {
+        const res = await mixCrossfade(
+          deckA.result.smiles,
+          deckB.result.smiles,
+          deck === "A" ? 0 : 1,
+          eqLow,
+          eqMid,
+          eqHigh
+        );
+        wavUrl = res.wav;
+      } else {
+        const res = await mix$1(state.result.smiles, eqLow, eqMid, eqHigh);
+        wavUrl = res.wav;
+      }
       const ref = deck === "A" ? playerARef : playerBRef;
       if (ref.current) {
         try {
@@ -37281,15 +37515,14 @@ function App() {
       await start();
       const player = new Player({
         url: wavUrl,
-        loop: true,
-        autostart: true,
-        volume: gainToDb(
-          Math.max(1e-3, deck === "A" ? 1 - crossfadeT : crossfadeT)
-        )
+        loop: true
       }).toDestination();
-      const vol = state.volume;
-      player.volume.value = player.volume.value + gainToDb(Math.max(1e-3, vol));
+      player.volume.value = gainToDb(
+        Math.max(1e-3, deck === "A" ? 1 - crossfadeT : crossfadeT)
+      );
       ref.current = player;
+      await loaded();
+      player.start();
       if (deck === "A") {
         setDeckA((prev) => prev ? { ...prev, isPlaying: true } : prev);
       } else {
@@ -37366,8 +37599,24 @@ function App() {
       children: [
         /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-center justify-between px-2", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "text-lg font-bold tracking-widest", style: { color: "#00ff88" }, children: "SAMPLES-Live" }),
-          /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "text-xs font-mono", style: { color: "#333" }, children: backendStatus })
+          /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-center gap-3", children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsx(
+              "button",
+              {
+                onClick: () => setShowMidi((v2) => !v2),
+                className: "px-2 py-0.5 rounded text-xs font-mono transition-all duration-150",
+                style: {
+                  background: showMidi ? "#00ff8822" : "#1a1a1a",
+                  border: "1px solid #00ff8844",
+                  color: "#00ff88"
+                },
+                children: "MIDI"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "text-xs font-mono", style: { color: "#333" }, children: backendStatus })
+          ] })
         ] }),
+        showMidi && /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "shrink-0", children: /* @__PURE__ */ jsxRuntimeExports.jsx(MidiLearn, { onMapping: handleMidiMapping }) }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex gap-3 flex-1 min-h-0", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "flex-1 min-w-0 overflow-y-auto", children: /* @__PURE__ */ jsxRuntimeExports.jsx(
             Deck,

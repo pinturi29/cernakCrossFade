@@ -1,0 +1,32 @@
+[
+  {
+    "t": 0.0,
+    "smiles": "CCC(C)n1ncn(-c2ccc(N3CCN(c4ccc(OC[C@H]5CO[C@](Cn6cncn6)(c6ccc(Cl)cc6Cl)O5)cc4)CC3)cc2)c1=O",
+    "similarity_A": 1.0,
+    "similarity_B": 0.17777777777777778
+  },
+  {
+    "t": 0.25,
+    "smiles": "CC=C1C(CN2CCN(c3ccc(-n4cnn(N(C)CC)c4=O)cc3)CC2)=CC(O)OC1(CC=C(Cl)C=CCl)Cn1cncn1",
+    "similarity_A": 0.3917525773195876,
+    "similarity_B": 0.17857142857142858
+  },
+  {
+    "t": 0.5,
+    "smiles": "C=C1C=CC(N2CCN3C=CC(N4C=NN(C(C)CC)C4C)=CC3C2)=C1OCCCOC(O)(CC(Cl)=CCF)Cn1cncn1",
+    "similarity_A": 0.2328767123287671,
+    "similarity_B": 0.2073170731707317
+  },
+  {
+    "t": 0.75,
+    "smiles": "CCC=CCC1C=CC(c2ncncc2F)C(O)(CCC2NCCC2=CCF)C1n1cncn1",
+    "similarity_A": 0.1320754716981132,
+    "similarity_B": 0.2537313432835821
+  },
+  {
+    "t": 1.0,
+    "smiles": "C[C@@H](c1ncncc1F)[C@](O)(Cn1cncn1)c1ccc(F)cc1F",
+    "similarity_A": 0.17777777777777778,
+    "similarity_B": 1.0
+  }
+]

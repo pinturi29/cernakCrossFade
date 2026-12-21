@@ -1,0 +1,83 @@
+[
+  {
+    "t": 0.25,
+    "smiles": "C=C1C=C(Cl)C(C)=C1N1N=CN=C2C=C1C(OCCCN1CCOCC1OC)CC2",
+    "key": "G",
+    "performance_mode": "Dorian",
+    "beat_family": "house",
+    "bpm": 124,
+    "bars": 16,
+    "duration_seconds": 35.91111111111111,
+    "mix": "t025/full_mix.wav",
+    "stems": [
+      "melody",
+      "bass",
+      "chords",
+      "arpeggio",
+      "drums"
+    ],
+    "stem_gains": {
+      "melody": 0.85,
+      "bass": 1.05,
+      "chords": 0.6,
+      "arpeggio": 0.55,
+      "drums": 1.0
+    },
+    "master_gain": 8.556241106661385,
+    "core_midi_roundtrip_verified": true
+  },
+  {
+    "t": 0.5,
+    "smiles": "CCCCn1c(=O)c(CC)c(OC)c2cnc(NC3=CC=C(N4CCNCC4)CN3)nc21",
+    "key": "G",
+    "performance_mode": "Dorian",
+    "beat_family": "downtempo",
+    "bpm": 124,
+    "bars": 16,
+    "duration_seconds": 35.91111111111111,
+    "mix": "t050/full_mix.wav",
+    "stems": [
+      "melody",
+      "bass",
+      "chords",
+      "arpeggio",
+      "drums"
+    ],
+    "stem_gains": {
+      "melody": 0.85,
+      "bass": 1.05,
+      "chords": 0.6,
+      "arpeggio": 0.55,
+      "drums": 1.0
+    },
+    "master_gain": 7.987598258059215,
+    "core_midi_roundtrip_verified": true
+  },
+  {
+    "t": 0.75,
+    "smiles": "CCc1ccc(Nc2ncc3cc(C(C)=O)c(=O)n(C4CCCC4)c3n2)nc1",
+    "key": "G",
+    "performance_mode": "Dorian",
+    "beat_family": "techno",
+    "bpm": 124,
+    "bars": 16,
+    "duration_seconds": 35.91111111111111,
+    "mix": "t075/full_mix.wav",
+    "stems": [
+      "melody",
+      "bass",
+      "chords",
+      "arpeggio",
+      "drums"
+    ],
+    "stem_gains": {
+      "melody": 0.85,
+      "bass": 1.05,
+      "chords": 0.6,
+      "arpeggio": 0.55,
+      "drums": 1.0
+    },
+    "master_gain": 8.263376071403274,
+    "core_midi_roundtrip_verified": true
+  }
+]

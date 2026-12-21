@@ -1,0 +1,57 @@
+[
+  {
+    "t": 0.0,
+    "path_index": 0,
+    "slider_position": 0,
+    "smiles": "CN1CC[C@]23c4c5ccc(O)c4O[C@H]2[C@@H](O)C=C[C@H]3[C@H]1C5",
+    "selfies": "[C][N][C][C][C@expl][C][=C][C][=C][C][Branch1_1][C][O][=C][Ring1][Branch1_3][O][C@Hexpl][Ring1][Branch2_3][C@@Hexpl][Branch1_1][C][O][C][=C][C@Hexpl][Ring1][#C][C@Hexpl][Ring2][Ring1][Ring1][C][Ring1][#C]",
+    "similarity_A": 1.0,
+    "similarity_B": 0.0898876404494382,
+    "joint_similarity": -0.6873091819167463,
+    "progress": 0.08247422680412371
+  },
+  {
+    "t": 0.25,
+    "path_index": 25,
+    "slider_position": 25,
+    "smiles": "CCCN1CC2(C)c3cc4ccc3CC1C2C(OOO)=C4",
+    "selfies": "[C][C][C][N][C][C][Branch1_1][C][C][C][=C][C][=C][C][=C][Ring1][Branch1_2][C][C][Ring1][N][C][Ring1][O][C][Branch1_1][Ring2][O][O][O][=C][Ring1][N]",
+    "similarity_A": 0.23711340206185566,
+    "similarity_B": 0.0898876404494382,
+    "joint_similarity": 0.025562840107301272,
+    "progress": 0.2748848742472547
+  },
+  {
+    "t": 0.5,
+    "path_index": 50,
+    "slider_position": 51,
+    "smiles": "Cc1cnn(C)c2c3oc1C(N)N(C=2)CCC=3",
+    "selfies": "[C][C][C][=N][N][Branch1_1][C][C][C][C][O][C][Expl=Ring1][Branch2_2][C][Branch1_1][C][N][N][Branch1_1][Ring2][C][Expl=Ring1][Branch2_1][C][C][C][Expl=Ring1][Branch2_3]",
+    "similarity_A": 0.16129032258064516,
+    "similarity_B": 0.14864864864864866,
+    "joint_similarity": 0.20991711538076338,
+    "progress": 0.47960618846694797
+  },
+  {
+    "t": 0.75,
+    "path_index": 74,
+    "slider_position": 75,
+    "smiles": "Cn1c2c(c(=O)[nH]c1=O)NCC=N2",
+    "selfies": "[C][N][C][=C][Branch1_1][Branch2_3][C][Branch1_2][C][=O][NHexpl][C][Ring1][Branch1_3][=O][N][C][C][=N][Ring1][O]",
+    "similarity_A": 0.10344827586206896,
+    "similarity_B": 0.23728813559322035,
+    "joint_similarity": 0.05680415894735775,
+    "progress": 0.6963979416809605
+  },
+  {
+    "t": 1.0,
+    "path_index": 99,
+    "slider_position": 100,
+    "smiles": "Cn1c(=O)c2c(ncn2C)n(C)c1=O",
+    "selfies": "[C][N][C][Branch1_2][C][=O][C][=C][Branch1_1][Branch1_3][N][=C][N][Ring1][Branch1_1][C][N][Branch1_1][C][C][C][Ring1][N][=O]",
+    "similarity_A": 0.0898876404494382,
+    "similarity_B": 1.0,
+    "joint_similarity": -0.6873091819167463,
+    "progress": 0.9175257731958762
+  }
+]
